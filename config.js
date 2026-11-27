@@ -1,15 +1,12 @@
-// ============================================================
-// EDIT YOUR INFO HERE — Everything on the portfolio updates automatically
-// ============================================================
 window.SITE_CONFIG = {
-  name: "Alex Dev",                      // Change to your display name / nickname
+  name: "XiTi19",
   role: "Web Developer & Automation Builder",
   tagline: "Fast, high-converting landing pages & Python automation scripts delivered in 24–48 hours.",
   location: "Available Worldwide (UTC+7)",
-  email: "your.email@example.com",       // Replace with your real email
+  email: "xixititi19@gmail.com",
   github: "https://github.com/titixixi19",
-  telegram: "https://t.me/yourusername", // Optional: leave "" to hide
-  discord: "yourusername",               // Optional: leave "" to hide
-  payments: ["PayPal", "Crypto (USDT / USDC)", "Wise / Payoneer"],
+  telegram: "https://t.me/STjacking",
+  discord: "",
+  payments: ["PayPal"],
   availabilityText: "Open for new projects — 24–48h delivery"
 };
